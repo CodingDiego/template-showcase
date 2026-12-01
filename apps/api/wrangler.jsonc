@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "template-showcase-api",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "env": {
+    "staging": {
+      "name": "template-showcase-api-staging"
+    },
+    "dev": {
+      "name": "template-showcase-api-dev"
+    }
+  }
+}
